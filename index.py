@@ -88,7 +88,7 @@ body{margin:0;background:#080d19;color:#e8edf7;font-family:Inter,Arial,sans-seri
 <aside class="sidebar">
   <div class="brand"><div class="logo">A</div>Anees AI</div>
   <button class="newchat" onclick="newChat()">＋ &nbsp; New conversation</button>
-  <div class="sidebottom">Anees AI Assistant<br>Powered by Anthropic<br><br>Three-layer AI guardrails</div>
+  <div class="sidebottom">Anees AI Assistant<br> Developed by Muhammad Anees <br><br></div>
 </aside>
 <main class="main">
   <header class="topbar">
